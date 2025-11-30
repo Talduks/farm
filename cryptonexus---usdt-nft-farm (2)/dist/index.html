@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CryptoNexus | Farm de USDT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              'app-bg': '#181A20',
+              'app-card': '#2B3139',
+              'app-primary': '#FCD535', // Amarelo/Laranja estilo Binance
+              'app-blue': '#1E80FF',
+              'app-text': '#EAECEF',
+              'app-gray': '#848E9C',
+              'usdt-green': '#26A17B',
+            },
+            animation: {
+              'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #181A20;
+        color: #EAECEF;
+      }
+      /* Remove scrollbar for mobile feel */
+      ::-webkit-scrollbar {
+        width: 0px;
+        background: transparent;
+      }
+      .toggle-checkbox:checked {
+        right: 0;
+        border-color: #FCD535;
+      }
+      .toggle-checkbox:checked + .toggle-label {
+        background-color: #FCD535;
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-CZFA3a4M.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+</body>
+</html>
